@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="人工智能六类计算与理论考点复习网站：匈牙利法、最短路、最大流增广链、SVM、MLP 与 CNN。">
+  <meta name="theme-color" id="themeColorMeta" content="#f5f1e8">
+  <title>算理｜人工智能专题复习</title>
+  <script>
+    (() => {
+      try {
+        const saved = localStorage.getItem("ai-review-theme-2026");
+        const dark = saved ? saved === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+        document.documentElement.dataset.theme = dark ? "dark" : "light";
+      } catch (_) {
+        document.documentElement.dataset.theme = "light";
+      }
+    })();
+  </script>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#mainContent">跳到正文</a>
+
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="算理·人工智能专题复习首页">
+      <span class="brand-mark" aria-hidden="true">∑</span>
+      <span class="brand-copy"><strong>算理</strong><small>AI 专题复习</small></span>
+    </a>
+
+    <nav class="main-nav" aria-label="主导航">
+      <a href="#home" data-nav="home">学习地图</a>
+      <a href="#practice" data-nav="practice">专题训练</a>
+      <a href="#mistakes" data-nav="mistakes">错题本 <span class="nav-badge" id="mistakeBadge">0</span></a>
+    </nav>
+
+    <div class="top-actions">
+      <button class="icon-button" id="themeToggle" type="button" aria-label="切换深色模式" aria-pressed="false">
+        <span class="theme-sun" aria-hidden="true">☀</span><span class="theme-moon" aria-hidden="true">☾</span>
+      </button>
+      <a class="button button-small button-primary top-practice" href="#practice">开始练习</a>
+    </div>
+  </header>
+
+  <main id="mainContent" tabindex="-1"></main>
+
+  <footer class="site-footer">
+    <div><strong>算理 · 人工智能专题复习</strong><p>静态离线可用 · 进度仅保存在当前浏览器</p></div>
+    <div class="footer-actions">
+      <button type="button" class="text-button" data-action="reset-progress">重置学习记录</button>
+    </div>
+  </footer>
+
+  <dialog class="app-dialog" id="appDialog" aria-labelledby="dialogTitle">
+    <form method="dialog">
+      <div class="dialog-kicker">请确认</div>
+      <h2 id="dialogTitle">操作确认</h2>
+      <p id="dialogText"></p>
+      <div class="dialog-actions">
+        <button class="button button-ghost" value="cancel">取消</button>
+        <button class="button button-danger" value="confirm" id="dialogConfirm">确认</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="content.js"></script>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
