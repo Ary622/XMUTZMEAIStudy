@@ -2,7 +2,7 @@
 
 人工智能六类计算与理论考点复习网站。
 
-在线访问地址（Pages 部署完成后）：
+在线访问：
 
 <https://ary622.github.io/XMUTZMEAIStudy/>
 
